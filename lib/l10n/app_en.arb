@@ -1,0 +1,114 @@
+{
+  "imageToPdf": "Image To PDF",
+  "exitApp": "Exit App",
+  "areYouSureExit": "Are you sure you want to exit?",
+  "cancel": "Cancel",
+  "limitReached": "Limit Reached",
+  "onlyFirstImagesSelected": "Only first {maxImages} images will be selected",
+  "@onlyFirstImagesSelected": {
+    "placeholders": {
+      "maxImages": {
+        "type": "int",
+        "example": "10"
+      }
+    }
+  },
+  "errorPickingImages": "Error picking images",
+  "errorPickingImagesWithError": "Error picking images: {error}",
+  "@errorPickingImagesWithError": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Camera not available"
+      }
+    }
+  },
+  "pdfGenerated": "PDF Generated",
+  "openPdfPrompt": "Do you want to open the PDF file?",
+  "open": "Open",
+  "pickImagesFromGallery": "Pick images from gallery",
+  "errorWhileConvertingPdf": "Error while converting PDF",
+  "pdfConversionError": "PDF conversion error: {error}",
+  "@pdfConversionError": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "File corrupted"
+      }
+    }
+  },
+  "photoAddedSuccessfully": "Photo added successfully",
+  "errorTakingPhoto": "Error taking photo: {error}",
+  "@errorTakingPhoto": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Permission denied"
+      }
+    }
+  },
+  "hereIsYourPdfFile": "Here is your PDF file.",
+  "fileDoesNotExist": "File does not exist",
+  "errorSharingFile": "Error sharing file: {error}",
+  "@errorSharingFile": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "File not found"
+      }
+    }
+  },
+  "editFileName": "Edit File Name",
+  "fileName":"File Name",
+  "enterNewName": "Enter new name (e.g., myfile.pdf)",
+  "errorRenamingFile": "Error renaming file: {error}",
+  "@errorRenamingFile": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Permission denied"
+      }
+    }
+  },
+  "save": "Save",
+  "deleteFile": "Delete File?",
+  "deletePdfPrompt": "Are you sure you want to delete this PDF?",
+  "fileDeleted": "File deleted",
+  "errorDeletingFile": "Error deleting file: {error}",
+  "@errorDeletingFile": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Permission denied"
+      }
+    }
+  },
+  "delete": "Delete",
+  "errorGeneratingThumbnail": "Error generating thumbnail: {error}",
+  "@errorGeneratingThumbnail": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Unsupported format"
+      }
+    }
+  },
+  "removeThisImage": "Remove This Image?",
+  "removeImagePrompt": "Do you want to remove this image from the selection?",
+  "pdfFileNotFound": "PDF file not found!",
+  "createNewPdf": "Create New PDF",
+  "browseFromGallery": "Browse From Gallery",
+  "camera": "Camera",
+  "convertToPdf": "Convert to PDF",
+  "viewPdf": "View PDF",
+  "deleteConfirmation": "Delete Confirmation",
+  "clearScreenPrompt": "Are you sure you want to clear screen?",
+  "selectedImagesCleared": "Selected images cleared",
+  "ok": "OK",
+  "recentFiles": "Recent Files",
+  "noRecentFiles": "No recent files available",
+  "selectLanguage": "Select Language",
+  "confirm": "Confirm"
+  
+
+}

@@ -1,0 +1,112 @@
+{
+  "imageToPdf": "تحويل الصور إلى PDF",
+  "exitApp": "الخروج من التطبيق",
+  "areYouSureExit": "هل أنت متأكد أنك تريد الخروج؟",
+  "cancel": "إلغاء",
+  "limitReached": "تم الوصول إلى الحد",
+  "onlyFirstImagesSelected": "سيتم اختيار أول {maxImages} صور فقط",
+  "@onlyFirstImagesSelected": {
+    "placeholders": {
+      "maxImages": {
+        "type": "int",
+        "example": "10"
+      }
+    }
+  },
+  "errorPickingImages": "حدث خطأ أثناء اختيار الصور",
+  "errorPickingImagesWithError": "حدث خطأ أثناء اختيار الصور: {error}",
+  "@errorPickingImagesWithError": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "الكاميرا غير متاحة"
+      }
+    }
+  },
+  "pdfGenerated": "تم إنشاء ملف PDF",
+  "openPdfPrompt": "هل تريد فتح ملف PDF؟",
+  "open": "فتح",
+  "pickImagesFromGallery": "اختر الصور من المعرض",
+  "errorWhileConvertingPdf": "حدث خطأ أثناء تحويل PDF",
+  "pdfConversionError": "خطأ في تحويل PDF: {error}",
+  "@pdfConversionError": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "الملف تالف"
+      }
+    }
+  },
+  "photoAddedSuccessfully": "تمت إضافة الصورة بنجاح",
+  "errorTakingPhoto": "حدث خطأ أثناء التقاط الصورة: {error}",
+  "@errorTakingPhoto": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "تم رفض الإذن"
+      }
+    }
+  },
+  "hereIsYourPdfFile": "هذا هو ملف PDF الخاص بك.",
+  "fileDoesNotExist": "الملف غير موجود",
+  "errorSharingFile": "حدث خطأ أثناء مشاركة الملف: {error}",
+  "@errorSharingFile": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "الملف غير موجود"
+      }
+    }
+  },
+  "editFileName": "تعديل اسم الملف",
+  "fileName": "اسم الملف",
+  "enterNewName": "أدخل اسمًا جديدًا (مثل: myfile.pdf)",
+  "errorRenamingFile": "حدث خطأ أثناء إعادة تسمية الملف: {error}",
+  "@errorRenamingFile": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "تم رفض الإذن"
+      }
+    }
+  },
+  "save": "حفظ",
+  "deleteFile": "حذف الملف؟",
+  "deletePdfPrompt": "هل أنت متأكد أنك تريد حذف ملف PDF هذا؟",
+  "fileDeleted": "تم حذف الملف",
+  "errorDeletingFile": "حدث خطأ أثناء حذف الملف: {error}",
+  "@errorDeletingFile": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "تم رفض الإذن"
+      }
+    }
+  },
+  "delete": "حذف",
+  "errorGeneratingThumbnail": "حدث خطأ أثناء إنشاء الصورة المصغرة: {error}",
+  "@errorGeneratingThumbnail": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "تنسيق غير مدعوم"
+      }
+    }
+  },
+  "removeThisImage": "إزالة هذه الصورة؟",
+  "removeImagePrompt": "هل تريد إزالة هذه الصورة من التحديد؟",
+  "pdfFileNotFound": "ملف PDF غير موجود!",
+  "createNewPdf": "إنشاء ملف PDF جديد",
+  "browseFromGallery": "تصفح من المعرض",
+  "camera": "الكاميرا",
+  "convertToPdf": "تحويل إلى PDF",
+  "viewPdf": "عرض PDF",
+  "deleteConfirmation": "تأكيد الحذف",
+  "clearScreenPrompt": "هل أنت متأكد أنك تريد مسح الشاشة؟",
+  "selectedImagesCleared": "تم مسح الصور المحددة",
+  "ok": "موافق",
+  "recentFiles": "الملفات الأخيرة",
+  "noRecentFiles": "لا توجد ملفات حديثة",
+  "selectLanguage": "اختر لغة",
+  "confirm": "تأكيد"
+}
